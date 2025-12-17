@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+pyproject.toml
+20251210T050320Z_deepseek_deepseek-v3.2.json
+20251210T050650Z_google_gemini-2.5-pro.json
+20251210T050545Z_anthropic_claude-sonnet-4.5.json
+20251210T045754Z_z-ai_glm-4.6.json
+20251210T045616Z_moonshotai_kimi-k2-0905.json
+20251210T043927Z_openai_gpt-5-chat.json
+20251210T043907Z_qwen_qwen3-max.json
+20251210T043534Z_openai_gpt-5-chat.json
+main.py
+.python_version
